@@ -1,0 +1,33 @@
+# Build output (PSPSDK)
+*.o
+*.a
+*.elf
+*.prx
+*.PBP
+PARAM.SFO
+build/
+out/
+
+# Game and firmware files (never committed)
+*.iso
+*.cso
+*.zso
+*.dax
+*.jso
+EBOOT_*.PBP
+flash0/
+flash1/
+*.bin
+
+# Python (bridge, installer-pc)
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
