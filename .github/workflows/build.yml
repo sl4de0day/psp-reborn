@@ -52,3 +52,13 @@ jobs:
           name: psp-reborn-build
           path: dist/
           if-no-files-found: warn
+
+  third-party:
+    name: Third-party downloads and checksums
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Download and verify every pinned component
+        run: python3 tools/fetch_third_party.py --all

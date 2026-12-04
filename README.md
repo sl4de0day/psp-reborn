@@ -18,7 +18,7 @@ Work happens in this order. The full task list with every sub-task is in the [ro
 - [x] Draft installation guide for a stock PSP ([INSTALL.md](docs/INSTALL.md))
 - [x] Docker-based PSPSDK development environment ([DEVELOPMENT.md](docs/DEVELOPMENT.md))
 - [x] Automated builds with GitHub Actions
-- [ ] Collect bundled components and verify their licenses
+- [x] Collect bundled components and verify their licenses ([third_party](third_party/README.md))
 - [ ] Verify the installation guide on the test device (PSP-3004, 6.61)
 
 ### Phase 1: Install and It Works (v0.1)

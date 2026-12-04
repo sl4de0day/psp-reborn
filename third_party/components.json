@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "description": "Pinned third-party components used by psp-reborn. Files are downloaded from upstream and verified by SHA-256; they are never committed to this repository. See third_party/README.md.",
+  "components": [
+    {
+      "id": "fasterark-full",
+      "name": "FasterARK (Full)",
+      "purpose": "ARK-5 installer for official firmware 6.60/6.61. Includes CustomIPL (permanent CFW), DC10 (recovery), VSH Menu, Time Machine, OC Tester.",
+      "project": "https://github.com/PSP-Arkfive/FasterARK",
+      "version": "ARK-5.3.0",
+      "released": "2026-12-04",
+      "url": "https://github.com/PSP-Arkfive/FasterARK/releases/download/ARK-5.3.0/FasterARK_psp_full.zip",
+      "file": "FasterARK_psp_full.zip",
+      "size": 32654711,
+      "sha256": "484bd9735e6271a5d416c88335d41492165c51ca1e99294808c95ed2a9f1428b",
+      "license": "Not stated by the repository (bundles GPL-3.0 components such as ARK-5, CustomIPL and DC10)",
+      "redistribute": false,
+      "install": "Extract to the Memory Stick root. Creates PSP/GAME/FasterARK, PSP/GAME/CustomIPL, PSP/GAME/DC10, PSP/GAME/TimeMachine, PSP/GAME/OC_Tester and PSP/SAVEDATA/ARK_01234.",
+      "default": true
+    },
+    {
+      "id": "fasterark-lite",
+      "name": "FasterARK (Lite)",
+      "purpose": "Smaller ARK-5 installer without DC10, VSH Menu and other extras.",
+      "project": "https://github.com/PSP-Arkfive/FasterARK",
+      "version": "ARK-5.3.0",
+      "released": "2026-12-04",
+      "url": "https://github.com/PSP-Arkfive/FasterARK/releases/download/ARK-5.3.0/FasterARK_psp_lite.zip",
+      "file": "FasterARK_psp_lite.zip",
+      "size": 20499316,
+      "sha256": "0da855658f190682f8221213861135cabfe0803578281ade75a0298856eddfde",
+      "license": "Not stated by the repository (bundles GPL-3.0 components such as ARK-5 and CustomIPL)",
+      "redistribute": false,
+      "install": "Extract to the Memory Stick root. Creates PSP/GAME/FasterARK, PSP/GAME/CustomIPL and PSP/SAVEDATA/ARK_01234.",
+      "default": false
+    },
+    {
+      "id": "aemu",
+      "name": "aemu (PRO Online)",
+      "purpose": "Ad-hoc multiplayer over the internet (Prometheus Online network).",
+      "project": "https://github.com/kethen/aemu",
+      "version": "2026-11-15",
+      "released": "2026-11-15",
+      "url": "https://github.com/kethen/aemu/releases/download/2026-11-15/aemu_f6bc457e.zip",
+      "file": "aemu_f6bc457e.zip",
+      "size": 2961872,
+      "sha256": "81c9ea06896af1c69cc4e9b90965b1428629dad21338ceb9ad91b827570222da",
+      "license": "GPL-3.0 (gpl-3.0.txt in the repository)",
+      "redistribute": true,
+      "install": "Copy the release build (dist_660_release) as described in the upstream installation.md. Setup will be automated in Phase 2.",
+      "default": false
+    }
+  ]
+}

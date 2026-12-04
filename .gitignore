@@ -31,3 +31,6 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Downloaded third-party components (see tools/fetch_third_party.py)
+third_party/downloads/

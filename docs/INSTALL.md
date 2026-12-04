@@ -83,7 +83,7 @@ In the XMB, pressing **Select** opens the VSH Overlay (and the VSH Menu with the
 |---|---|
 | Before you start (firmware check) | Verified: 6.61 |
 | Step 1: Download FasterARK | Pending |
-| Step 2: Folder layout on the Memory Stick | Pending |
+| Step 2: Folder layout on the Memory Stick | Verified against the ARK-5.3.0 release zip; pending on device |
 | Step 3: FasterARK runs, XMB name and location | Pending |
 | Step 4: CustomIPL installs, ARK loads after a cold boot | Pending |
 | Step 5: WPA2 Support setting name and location | Pending |

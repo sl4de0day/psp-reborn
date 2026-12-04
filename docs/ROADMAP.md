@@ -65,11 +65,11 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [x] Automated builds with GitHub Actions (releases to be added with the first package) - Easy, Medium impact
 
 ### Collecting existing solutions
-- [ ] Find and download the latest release of every component in the "Bundled Existing Solutions" table - Easy, High impact
-- [ ] Check every component's license (can it be redistributed, is source required?) - Easy, High impact
-- [ ] For components that cannot be redistributed, define a "download link plus install step" approach - Easy, Medium impact
-- [ ] `CREDITS.md`: author, link and license of every component - Easy, Medium impact
-- [ ] `third_party/` folder with pinned versions - Easy, Medium impact
+- [x] Find and download the latest release of every component in the "Bundled Existing Solutions" table ([components.json](../third_party/components.json)) - Easy, High impact
+- [x] Check every component's license (can it be redistributed, is source required?) - Easy, High impact
+- [x] For components that cannot be redistributed, define a "download link plus install step" approach (all components are downloaded from upstream and checksum-verified) - Easy, Medium impact
+- [x] `CREDITS.md`: author, link and license of every component - Easy, Medium impact
+- [x] `third_party/` folder with pinned versions and SHA-256 checksums - Easy, Medium impact
 
 ### Test device: PSP-3004 (stock)
 - [x] Record the stock firmware version (6.61) - Easy
