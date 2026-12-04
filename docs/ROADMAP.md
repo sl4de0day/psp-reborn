@@ -94,7 +94,10 @@ We do not rewrite problems that have already been solved. Existing solutions are
 ## Phase 1: "Install and It Works" (v0.1)
 
 ### Installation
-- [ ] **PC setup wizard** (Windows/Linux/macOS): formats the Memory Stick and copies files to the right places - Easy, High impact
+- [x] **PC setup wizard v0.1** (command line, Windows/Linux/macOS): finds the Memory Stick, checks for an existing CFW, downloads and verifies FasterARK, backs up saves, copies and verifies files ([installer-pc](../installer-pc/README.md)) - Easy, High impact
+- [ ] PC setup wizard: test with a real Memory Stick and PSP (on hold with the test device) - Easy, High impact
+- [ ] PC setup wizard: graphical interface - Medium, High impact
+- [ ] PC setup wizard: single-file Windows `.exe` and macOS/Linux builds in CI - Medium, High impact
 - [ ] Firmware version detector ("update to 6.61 first" warning) - Easy, Medium impact
 - [ ] Detect existing custom firmware (PRO, LME, ARK-4, Infinity) and offer a migration path - Medium, High impact
 - [ ] Migration guide: PSPs that already have PRO, LME, ARK-4 or Infinity - Easy, High impact

@@ -22,7 +22,7 @@ Work happens in this order. The full task list with every sub-task is in the [ro
 - [ ] Verify the installation guide on the test device (PSP-3004, 6.61)
 
 ### Phase 1: Install and It Works (v0.1)
-- [ ] PC setup wizard (stock PSP to ARK-5 to psp-reborn package)
+- [ ] PC setup wizard (stock PSP to ARK-5 to psp-reborn package): [command-line v0.1](installer-pc/README.md) done; hardware test, GUI and `.exe` pending
 - [ ] On-device one-click installer
 - [ ] Tested plugin bundle with safe mode and WPA2 enabled by default
 - [ ] Per-game CPU profiles

@@ -21,6 +21,9 @@ This guide takes a **stock PSP** (official Sony firmware, nothing installed) to 
 
 ---
 
+> **Shortcut:** the [PC setup wizard](../installer-pc/README.md) does Steps 1 and 2 for you (download, checksum check, backup, copy):
+> `python installer-pc/psp_reborn_setup.py`
+
 ## Step 1: Download FasterARK
 FasterARK is the official ARK-5 installer for PSPs on official firmware.
 
