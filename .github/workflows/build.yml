@@ -1,0 +1,54 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  psp:
+    name: PSP homebrew and plugins
+    runs-on: ubuntu-latest
+    # Keep this tag in sync with tools/psp-dev.sh and tools/psp-dev.ps1.
+    container: pspdev/pspdev:v20261101
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Build every project with a Makefile
+        shell: sh
+        run: |
+          set -e
+          found=0
+          for mk in $(find examples plugins installer-psp tools -name Makefile 2>/dev/null | sort); do
+            dir=$(dirname "$mk")
+            echo "::group::Build $dir"
+            make -C "$dir"
+            echo "::endgroup::"
+            found=1
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No projects to build."
+          fi
+
+      - name: Collect build output
+        shell: sh
+        run: |
+          mkdir -p dist
+          find examples plugins installer-psp tools \( -name EBOOT.PBP -o -name '*.prx' \) 2>/dev/null | while read -r f; do
+            dest="dist/$(dirname "$f")"
+            mkdir -p "$dest"
+            cp "$f" "$dest/"
+          done
+          find dist -type f | sort
+
+      - name: Upload build output
+        uses: actions/upload-artifact@v4
+        with:
+          name: psp-reborn-build
+          path: dist/
+          if-no-files-found: warn

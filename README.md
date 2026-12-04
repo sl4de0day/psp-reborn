@@ -16,8 +16,8 @@ Work happens in this order. The full task list with every sub-task is in the [ro
 ### Phase 0: Preparation
 - [x] Repository, license (GPL-3.0) and README
 - [x] Draft installation guide for a stock PSP ([INSTALL.md](docs/INSTALL.md))
-- [ ] Docker-based PSPSDK development environment
-- [ ] Automated builds with GitHub Actions
+- [x] Docker-based PSPSDK development environment ([DEVELOPMENT.md](docs/DEVELOPMENT.md))
+- [x] Automated builds with GitHub Actions
 - [ ] Collect bundled components and verify their licenses
 - [ ] Verify the installation guide on the test device (PSP-3004, 6.61)
 
@@ -66,6 +66,7 @@ Work happens in this order. The full task list with every sub-task is in the [ro
 | [`db/`](db/) | Game compatibility, online status and patch databases |
 | [`docs/`](docs/) | Guides and the [roadmap](docs/ROADMAP.md) |
 | [`tools/`](tools/) | Development environment and helper tools |
+| [`examples/`](examples/) | Minimal homebrew examples |
 
 ## Contributing
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.

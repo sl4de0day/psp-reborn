@@ -61,8 +61,8 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [x] Create the GitHub repository (`psp-reborn`) and folder layout - Easy
 - [x] README: vision ("the only repo a stock PSP owner needs"), supported models, quick start - Easy, High impact
 - [x] Choose a license: **GPL-3.0** (compatible with ARK-5 and bundled components) - Easy
-- [ ] Docker-based PSPSDK development environment - Easy, Medium impact
-- [ ] Automated builds and releases with GitHub Actions - Easy, Medium impact
+- [x] Docker-based PSPSDK development environment ([DEVELOPMENT.md](DEVELOPMENT.md)) - Easy, Medium impact
+- [x] Automated builds with GitHub Actions (releases to be added with the first package) - Easy, Medium impact
 
 ### Collecting existing solutions
 - [ ] Find and download the latest release of every component in the "Bundled Existing Solutions" table - Easy, High impact
@@ -206,6 +206,7 @@ psp-reborn/
 ├── db/                # Compatibility, online status, 60 FPS patches (JSON)
 ├── docs/              # Guides and this roadmap
 ├── tools/             # Docker environment, CSO converter
+├── examples/          # Minimal homebrew examples (hello world)
 ├── CREDITS.md         # Bundled projects and their authors
 └── .github/workflows/ # Automated builds
 ```
