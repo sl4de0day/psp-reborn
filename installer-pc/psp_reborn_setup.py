@@ -76,21 +76,20 @@ class SetupError(Exception):
 # ---------------------------------------------------------------------------
 
 def find_ci(base, relative):
-    """Return the existing path for `relative` under `base`, ignoring case, or None."""
+    """Return the existing path for `relative` under `base`, ignoring case, or None.
+
+    The returned path uses the names as they are stored on disk, also on
+    case-insensitive file systems (Windows, macOS).
+    """
     current = Path(base)
     for part in Path(relative).parts:
         if not current.is_dir():
             return None
-        match = None
-        exact = current / part
-        if exact.exists():
-            match = exact
-        else:
+        children = {child.name: child for child in current.iterdir()}
+        match = children.get(part)
+        if match is None:
             lowered = part.lower()
-            for child in current.iterdir():
-                if child.name.lower() == lowered:
-                    match = child
-                    break
+            match = next((c for name, c in children.items() if name.lower() == lowered), None)
         if match is None:
             return None
         current = match
