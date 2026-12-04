@@ -190,6 +190,9 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [ ] Analog stick replacement (1000/2000/3000 parts are not interchangeable) - Easy, Medium impact
 - [ ] Moving to ISO loading when the UMD drive fails - Easy, Medium impact
 - [ ] PSP-3000 screen interlacing and screen replacement options - Easy, Low impact
+- [ ] USB-C charging mod guide (kits for PSP-2000/3000; requires soldering) - Easy, Medium impact
+- [ ] IPS screen and large-battery builds: research compatible parts for the PSP-3000 - Easy, Medium impact
+- [ ] Overclock above 333 MHz (built into ARK-5, up to 483 MHz): test stability on the PSP-3004 with OC Tester and publish safe per-model values - Medium, High impact
 
 ---
 
