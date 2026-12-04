@@ -12,7 +12,7 @@
 | Property | Value |
 |---|---|
 | Model | **PSP-3004** (PSP-3000 series, Europe/PAL region) |
-| Software state | **Previously modified by the owner** (custom firmware used to load game backups; type to be identified). Will be returned to stock before testing the install guide. |
+| Software state | **6.61 PRO-C2** (PRO CFW installed with PROUPDATE, started with Fast Recovery). Whether a permanent patch is present is to be checked with a cold boot. Will be returned to stock before testing the install guide. |
 | Firmware version | **6.61** (base version; whether custom firmware is still active is to be checked) |
 | Motherboard revision | To be checked (TA-090v2 / TA-092 / TA-093 / TA-095), readable once CFW is installed |
 | RAM | 64 MB |
@@ -74,8 +74,9 @@ We do not rewrite problems that have already been solved. Existing solutions are
 ### Test device: PSP-3004 (stock)
 - [x] Record the firmware version (6.61) - Easy
 - [ ] Back up saves and the Memory Stick - Easy
-- [ ] Identify the custom firmware already on the device (System Information, Select-button menu, Memory Stick folders) - Easy, High impact
-- [ ] Return the device to stock 6.61 (method depends on the CFW found) - Medium, High impact
+- [x] Identify the custom firmware already on the device: 6.61 PRO-C2 (PROUPDATE, FastRecovery) - Easy, High impact
+- [ ] Cold boot check: does System Information show plain 6.61 after a full power-off? (rules out a permanent patch) - Easy, High impact
+- [ ] Return the device to stock 6.61: uninstall PRO with PROUPDATE, then optionally reflash official 6.61 (Chronoswitch) for a fully clean flash0 - Medium, High impact
 - [ ] Document known stock issues (Wi-Fi connection, boot time, XMB speed) for before/after comparison - Easy, Medium impact
 - [x] Install the official 6.61 update if needed (not needed, already on 6.61) - Easy
 - [ ] **Walk through the install path on this device step by step and turn it into a guide** (FasterARK, CustomIPL); draft in [INSTALL.md](INSTALL.md) - Easy, High impact
