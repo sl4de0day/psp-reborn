@@ -12,13 +12,13 @@
 | Property | Value |
 |---|---|
 | Model | **PSP-3004** (PSP-3000 series, Europe/PAL region) |
-| Software state | **Stock (official Sony firmware, nothing installed)** |
-| Firmware version | **6.61** (official, confirmed) |
+| Software state | **Previously modified by the owner** (custom firmware used to load game backups; type to be identified). Will be returned to stock before testing the install guide. |
+| Firmware version | **6.61** (base version; whether custom firmware is still active is to be checked) |
 | Motherboard revision | To be checked (TA-090v2 / TA-092 / TA-093 / TA-095), readable once CFW is installed |
 | RAM | 64 MB |
 | Wi-Fi | 802.11b, 2.4 GHz |
 
-> The project **always assumes the user starts from a stock PSP.** Every guide and installer is written for someone starting from scratch.
+> The project **always assumes the user starts from a stock PSP.** Every guide and installer is written for someone starting from scratch. Users whose PSP already has custom firmware (PRO, LME, ARK-4, Infinity) get a separate migration path.
 
 ---
 
@@ -72,9 +72,11 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [x] `third_party/` folder with pinned versions and SHA-256 checksums - Easy, Medium impact
 
 ### Test device: PSP-3004 (stock)
-- [x] Record the stock firmware version (6.61) - Easy
-- [ ] Document known stock issues (Wi-Fi connection, boot time, XMB speed) for before/after comparison - Easy, Medium impact
+- [x] Record the firmware version (6.61) - Easy
 - [ ] Back up saves and the Memory Stick - Easy
+- [ ] Identify the custom firmware already on the device (System Information, Select-button menu, Memory Stick folders) - Easy, High impact
+- [ ] Return the device to stock 6.61 (method depends on the CFW found) - Medium, High impact
+- [ ] Document known stock issues (Wi-Fi connection, boot time, XMB speed) for before/after comparison - Easy, Medium impact
 - [x] Install the official 6.61 update if needed (not needed, already on 6.61) - Easy
 - [ ] **Walk through the install path on this device step by step and turn it into a guide** (FasterARK, CustomIPL); draft in [INSTALL.md](INSTALL.md) - Easy, High impact
 - [ ] Record the motherboard revision - Easy
@@ -92,6 +94,8 @@ We do not rewrite problems that have already been solved. Existing solutions are
 ### Installation
 - [ ] **PC setup wizard** (Windows/Linux/macOS): formats the Memory Stick and copies files to the right places - Easy, High impact
 - [ ] Firmware version detector ("update to 6.61 first" warning) - Easy, Medium impact
+- [ ] Detect existing custom firmware (PRO, LME, ARK-4, Infinity) and offer a migration path - Medium, High impact
+- [ ] Migration guide: PSPs that already have PRO, LME, ARK-4 or Infinity - Easy, High impact
 - [ ] Automatic backup before installation - Medium, High impact
 - [ ] **On-device one-click installer** (FasterARK, CustomIPL, package) - Medium, High impact
 
