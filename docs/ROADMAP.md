@@ -72,6 +72,7 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [x] `third_party/` folder with pinned versions and SHA-256 checksums - Easy, Medium impact
 
 ### Test device: PSP-3004 (stock)
+> **On hold (2026-12-04):** the battery is empty and the charger is missing. Device tasks resume once it can be powered; work continues on tasks that do not need the device.
 - [x] Record the firmware version (6.61) - Easy
 - [ ] Back up saves and the Memory Stick - Easy
 - [x] Identify the custom firmware already on the device: 6.61 PRO-C2 (PROUPDATE, FastRecovery) - Easy, High impact
