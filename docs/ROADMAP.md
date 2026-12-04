@@ -12,8 +12,8 @@
 | Property | Value |
 |---|---|
 | Model | **PSP-3004** (PSP-3000 series, Europe/PAL region) |
-| Software state | **6.61 PRO-C2** (PRO CFW installed with PROUPDATE, started with Fast Recovery). Whether a permanent patch is present is to be checked with a cold boot. Will be returned to stock before testing the install guide. |
-| Firmware version | **6.61** (base version; whether custom firmware is still active is to be checked) |
+| Software state | **Infinity 2 + PRO-C2**: after a cold boot System Information shows 6.61 followed by the infinity symbol (Infinity, permanent), and PRO-C2 is started with Fast Recovery. Will be returned to stock with Chronoswitch before testing the install guide. |
+| Firmware version | **6.61** (base version) |
 | Motherboard revision | To be checked (TA-090v2 / TA-092 / TA-093 / TA-095), readable once CFW is installed |
 | RAM | 64 MB |
 | Wi-Fi | 802.11b, 2.4 GHz |
@@ -72,12 +72,11 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [x] `third_party/` folder with pinned versions and SHA-256 checksums - Easy, Medium impact
 
 ### Test device: PSP-3004 (stock)
-> **On hold (2026-12-04):** the battery is empty and the charger is missing. Device tasks resume once it can be powered; work continues on tasks that do not need the device.
 - [x] Record the firmware version (6.61) - Easy
 - [ ] Back up saves and the Memory Stick - Easy
 - [x] Identify the custom firmware already on the device: 6.61 PRO-C2 (PROUPDATE, FastRecovery) - Easy, High impact
-- [ ] Cold boot check: does System Information show plain 6.61 after a full power-off? (rules out a permanent patch) - Easy, High impact
-- [ ] Return the device to stock 6.61: uninstall PRO with PROUPDATE, then optionally reflash official 6.61 (Chronoswitch) for a fully clean flash0 - Medium, High impact
+- [x] Cold boot check: System Information shows 6.61 with the infinity symbol, so **Infinity is installed** (permanent) - Easy, High impact
+- [ ] Return the device to stock 6.61 with **Chronoswitch 7** and the official 6.61 update (the removal method the Infinity author documents; it also removes PRO) - Medium, High impact
 - [ ] Document known stock issues (Wi-Fi connection, boot time, XMB speed) for before/after comparison - Easy, Medium impact
 - [x] Install the official 6.61 update if needed (not needed, already on 6.61) - Easy
 - [ ] **Walk through the install path on this device step by step and turn it into a guide** (FasterARK, CustomIPL); draft in [INSTALL.md](INSTALL.md) - Easy, High impact
