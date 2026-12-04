@@ -13,7 +13,7 @@
 |---|---|
 | Model | **PSP-3004** (PSP-3000 series, Europe/PAL region) |
 | Software state | **Stock (official Sony firmware, nothing installed)** |
-| Firmware version | To be checked: Settings > System Settings > System Information |
+| Firmware version | **6.61** (official, confirmed) |
 | Motherboard revision | To be checked (TA-090v2 / TA-092 / TA-093 / TA-095), readable once CFW is installed |
 | RAM | 64 MB |
 | Wi-Fi | 802.11b, 2.4 GHz |
@@ -27,8 +27,8 @@ The path a user follows (our installers will automate it):
 
 1. **Check the firmware.** If it is not 6.61, install the official 6.61 update. We do not host Sony files; the installer downloads from the official source or points the user to it.
 2. **Prepare the Memory Stick** (format on the PSP, folder layout).
-3. **Launch temporary CFW** with the ARK-5 Loader.
-4. **Make CFW permanent** with Infinity 2 (recommended method for the PSP-3000).
+3. **Launch temporary CFW** with FasterARK (the ARK-5 installer).
+4. **Make CFW permanent** with CustomIPL ("New cIPL", the method ARK-5 recommends; requires 6.60 or 6.61 and is documented to work on all retail PSP models).
 5. **Install the psp-reborn package** (plugins, settings, tools).
 6. **Set up Wi-Fi** (WPA2 plugin plus router guide, or PSP Bridge).
 
@@ -40,8 +40,9 @@ We do not rewrite problems that have already been solved. Existing solutions are
 | Problem | Existing solution | How it is included |
 |---|---|---|
 | Custom firmware | **ARK-5** | Official release bundled (or git submodule) |
-| Permanent CFW | **Infinity 2** | Official release |
-| WPA2 Wi-Fi | **wpa2psp** plugin (integrated in ARK) | Enabled by default |
+| Permanent CFW | **CustomIPL** (New cIPL, bundled with FasterARK) | Official release |
+| Installer and recovery | **FasterARK** and **DC10** (unbricking tool) | Official release (Full variant) |
+| WPA2 Wi-Fi | **WPA2 Support** setting (built into ARK-5, based on wpa2psp) | Enabled by default |
 | Ad-hoc multiplayer over the internet | **PRO Online / aemu** | Preconfigured plugin |
 | Shut-down game servers | **PS Rewired**, AG Racing Foundation, etc. | Ready-made DNS profiles |
 | CPU speed | ARK-5 built-in overclock | Per-game profiles |
@@ -71,11 +72,11 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [ ] `third_party/` folder with pinned versions - Easy, Medium impact
 
 ### Test device: PSP-3004 (stock)
-- [ ] Record the stock firmware version - Easy
+- [x] Record the stock firmware version (6.61) - Easy
 - [ ] Document known stock issues (Wi-Fi connection, boot time, XMB speed) for before/after comparison - Easy, Medium impact
 - [ ] Back up saves and the Memory Stick - Easy
-- [ ] Install the official 6.61 update if needed - Easy
-- [ ] **Walk through the install path on this device step by step and turn it into a guide** (ARK-5, Infinity 2) - Easy, High impact
+- [x] Install the official 6.61 update if needed (not needed, already on 6.61) - Easy
+- [ ] **Walk through the install path on this device step by step and turn it into a guide** (FasterARK, CustomIPL); draft in [INSTALL.md](INSTALL.md) - Easy, High impact
 - [ ] Record the motherboard revision - Easy
 - [ ] Take a full backup after CFW (flash dump) - Medium
 - [ ] Later: find community testers for other models (1000, 2000, Go, Street) - Easy, Medium impact
@@ -92,7 +93,7 @@ We do not rewrite problems that have already been solved. Existing solutions are
 - [ ] **PC setup wizard** (Windows/Linux/macOS): formats the Memory Stick and copies files to the right places - Easy, High impact
 - [ ] Firmware version detector ("update to 6.61 first" warning) - Easy, Medium impact
 - [ ] Automatic backup before installation - Medium, High impact
-- [ ] **On-device one-click installer** (ARK-5, Infinity 2, package) - Medium, High impact
+- [ ] **On-device one-click installer** (FasterARK, CustomIPL, package) - Medium, High impact
 
 ### Plugin bundle and stability
 - [ ] Select and test plugins together (WPA2, PRO Online, CPU, remap, CWCheat) - Easy, High impact

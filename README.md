@@ -5,16 +5,48 @@
 psp-reborn is an open source project that turns a stock PSP (official firmware, nothing installed) into a **smoother, more stable device that can get back online**. It bundles the solutions the community has already built (ARK-5 CFW, WPA2 Wi-Fi, PRO Online and more) into a single package, and fills the remaining gaps with our own tools and plugins.
 
 > **Status: early development.** There is no installable release yet. Follow progress in the [roadmap](docs/ROADMAP.md).
+>
+> **Quick start:** to install ARK-5 custom firmware on a stock PSP today, see the [installation guide](docs/INSTALL.md) (draft, being verified on hardware).
 
 ---
 
-## Goals
-- **One-step setup:** stock PSP to CFW to the psp-reborn package
-- **Connectivity:** join modern Wi-Fi networks (WPA2), an HTTPS bridge (PSP Bridge), revived online game servers
-- **Performance:** per-game CPU profiles, faster XMB and game loading
-- **Stability:** a tested plugin bundle, safe mode, crash logger
-- **Controls:** analog stick calibration (drift), button remapping
-- **Guides:** step-by-step documentation, including hardware issues
+## To-Do
+Work happens in this order. The full task list with every sub-task is in the [roadmap](docs/ROADMAP.md).
+
+### Phase 0: Preparation
+- [x] Repository, license (GPL-3.0) and README
+- [x] Draft installation guide for a stock PSP ([INSTALL.md](docs/INSTALL.md))
+- [ ] Docker-based PSPSDK development environment
+- [ ] Automated builds with GitHub Actions
+- [ ] Collect bundled components and verify their licenses
+- [ ] Verify the installation guide on the test device (PSP-3004, 6.61)
+
+### Phase 1: Install and It Works (v0.1)
+- [ ] PC setup wizard (stock PSP to ARK-5 to psp-reborn package)
+- [ ] On-device one-click installer
+- [ ] Tested plugin bundle with safe mode and WPA2 enabled by default
+- [ ] Per-game CPU profiles
+- [ ] Wi-Fi / router setup guide and troubleshooting FAQ
+
+### Phase 2: Back Online (v0.5)
+- [ ] PSP Bridge: PSP-compatible hotspot, HTTPS proxy and DNS server
+- [ ] Network diagnostics tool
+- [ ] PRO Online preconfigured and DNS profiles for revived game servers
+- [ ] Save sync between PSP, PC and PPSSPP
+
+### Phase 3: Smooth and Stable (v1.0)
+- [ ] XMB game list cache and faster Memory Stick reads
+- [ ] Crash logger and plugin compatibility database
+- [ ] Analog stick calibration (drift) and button remapping
+- [ ] Homebrew store and system monitor
+
+### Phase 4: Next Generation (v2.0+)
+- [ ] TLS 1.2/1.3 on the PSP and a modern web browser
+- [ ] 60 FPS patches verified on real hardware
+- [ ] Virtual second analog stick and external controller input
+
+### Hardware Guides
+- [ ] microSD adapters, battery, analog stick, UMD drive and screen replacement
 
 ## Supported Models
 | Model | Status |
